@@ -9,9 +9,10 @@ namespace structx::queue // namespace for queue data structure
     template <typename t> // using template for dynamic data types
     class Queue // queue implementation
     {
-    
+
     private:
-        structx::list::LinkedList<t> container; // composition (not inheritance because we dont want to enable all linked list features for stack)
+        // composition (not inheritance because we dont want to enable all linked list features for stack)
+        structx::list::LinkedList<t> container; 
 
     public:
 
