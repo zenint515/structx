@@ -1,8 +1,8 @@
 #pragma once
 
 // declarations
-#include "list.h"
 #include <stdexcept>
+#include "list.h"
 
 namespace structx::queue // namespace for queue data structure
 {
@@ -13,7 +13,7 @@ namespace structx::queue // namespace for queue data structure
     private:
         // composition (not inheritance because we dont want to enable all linked list features for stack)
         structx::list::LinkedList<t> container; 
-
+        
     public:
 
         void printQueue() { container.printList(); } // printing queue 
