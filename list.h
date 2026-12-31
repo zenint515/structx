@@ -334,7 +334,6 @@ namespace structx::list
 		}
 
 		// Accessing node data
-		// get function
 		m get(int position)
 		{
 			if(position >= 0 && position <= size-1)
@@ -399,18 +398,20 @@ namespace structx::list
 			}
 		}
 
-		// building a list from an array or vector
+		// building a list from a vector
 		void buildList(const std::vector<m> arr)
 		{
 			for(auto i:arr)	insert_back(i);
 		}
 
+		// changing node value with new data by passing node itself.
 		void alter(node* target_node, m new_element)
 		{
 			if(target_node == nullptr) return;
 			else target_node->data = new_element;
 		}
 
+		// changing node value with new data by passing position of the node.
 		void update(int position, m new_element)
 		{
 			if(isEmpty()) return;
@@ -422,6 +423,7 @@ namespace structx::list
 			}
 		}
 
+		// replacing the value of all nodes containing the specified old value with newer value.
 		void replace(m old_element, m new_element)
 		{
 			if(isEmpty()) return;
@@ -436,7 +438,8 @@ namespace structx::list
 			}
 		}
 
-		void reverse()
+		// reversing a list
+		void reverse()	
 		{
 			if(isEmpty()) return;
 			else
